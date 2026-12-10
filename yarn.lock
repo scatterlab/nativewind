@@ -4070,7 +4070,7 @@ __metadata:
     react: "npm:19.2.3"
     react-native: "npm:0.86.3"
     react-native-builder-bob: "npm:^0.40.13"
-    react-native-css: "npm:@scatterlab/react-native-css@3.1.0-rc.1-zeta.2"
+    react-native-css: "npm:@scatterlab/react-native-css@4.0.0-rc.1-zeta.1"
     react-native-reanimated: "npm:4.5.1"
     react-native-safe-area-context: "npm:~5.7.0"
     react-native-worklets: "npm:0.10.1"
@@ -4082,7 +4082,7 @@ __metadata:
     typescript: "npm:~6.0.3"
     typescript-eslint: "npm:^8.40.0"
   peerDependencies:
-    react-native-css: 3.1.0-rc.1-zeta.2
+    react-native-css: 4.0.0-rc.1-zeta.1
     tailwindcss: ">4.1.11"
   languageName: unknown
   linkType: soft
@@ -11501,7 +11501,7 @@ __metadata:
     react-dom: "npm:19.2.3"
     react-native: "npm:0.86.3"
     react-native-builder-bob: "npm:^0.40.13"
-    react-native-css: "npm:@scatterlab/react-native-css@3.1.0-rc.1-zeta.2"
+    react-native-css: "npm:@scatterlab/react-native-css@4.0.0-rc.1-zeta.1"
     react-native-monorepo-config: "npm:^0.1.9"
     react-native-reanimated: "npm:4.5.1"
     react-native-web: "npm:~0.21.0"
@@ -11510,9 +11510,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"react-native-css@npm:@scatterlab/react-native-css@3.1.0-rc.1-zeta.2":
-  version: 3.1.0-rc.1-zeta.2
-  resolution: "@scatterlab/react-native-css@npm:3.1.0-rc.1-zeta.2::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40scatterlab%2Freact-native-css%2F3.1.0-rc.1-zeta.2%2F7472bdb5bb3181e92ccbb356a7106754a94f9ce3"
+"react-native-css@npm:@scatterlab/react-native-css@4.0.0-rc.1-zeta.1":
+  version: 4.0.0-rc.1-zeta.1
+  resolution: "@scatterlab/react-native-css@npm:4.0.0-rc.1-zeta.1::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40scatterlab%2Freact-native-css%2F4.0.0-rc.1-zeta.1%2F1cb503cfca12f7dfdcbf48d68100a633b9c1ee45"
   dependencies:
     "@types/debug": "npm:^4.1.12"
     babel-plugin-react-compiler: "npm:^19.1.0-rc.2"
@@ -11524,7 +11524,7 @@ __metadata:
     lightningcss: ">=1.27.0"
     react: ">=19"
     react-native: ">=0.88"
-  checksum: 10c0/3599f9398ea6e4698938e9ec64525dc3f03fde06a0bc29c68618b4d91ee06ca932d6e850f98d321edd48c02deeb00234f720fa4be3884a89c63bc7f64c75403f
+  checksum: 10c0/ee6769243276dd42bd6ce5f2632f86b01d14fe3086af518725dc7f67bd131a5d0fac8fde58fb34f7fac1f22fb41e1bcce85f35b45fbb3b03ffeaa749dd7e4cfd
   languageName: node
   linkType: hard
 
